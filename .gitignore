@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+dashboard.html
+watchlist.json
+journal.json
